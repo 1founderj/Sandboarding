@@ -9,6 +9,17 @@ node build/build.js --blank  # prueba: experiencia vacía (verifica que las secc
 ```
 Desplegar `dist/` en cualquier hosting estático con HTTPS. `_headers` (CSP, HSTS, etc.) y `_redirects` (301 de `/` según `Accept-Language`) funcionan en Netlify y Cloudflare Pages; en otros hostings replicar esas reglas en el servidor.
 
+## Despliegue en Vercel
+
+El repositorio incluye `vercel.json` para que Vercel detecte el proyecto sin configuración manual:
+
+- **Build Command:** `node build/build.js`
+- **Output Directory:** `dist`
+- **Root Directory:** la raíz del repositorio (déjala vacía en Vercel)
+- `/` redirige a la versión en español y se aplican las cabeceras de seguridad y caché.
+
+Si el proyecto de Vercel no redeploya automáticamente al recibir un push, pulsa **Redeploy** en el proyecto.
+
 ## Contenido (`content/`)
 - `site.json`: datos globales: marca, RUC, contacto, WhatsApp (solo dígitos con prefijo de país), teléfonos, redes, enlaces legales, IDs de analítica, endpoint del formulario, dominio y crédito fotográfico.
 - `{es,en}/experience.json`: textos, precios, horario, políticas, FAQ, etc. Campo vacío = elemento omitido; sección sin campos = sin sección, sin enlace de menú.

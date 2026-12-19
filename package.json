@@ -1,15 +1,11 @@
 {
-  "name": "sitio",
+  "name": "waiky-sandboarding",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Sitio web bilingüe de Waiky Adventours: sandboarding en las dunas de La Joya, Arequipa.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node build/build.js",
+    "build:blank": "node build/build.js --blank"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "@fontsource/alegreya-sans": "^5.3.1"
-  }
+  "license": "UNLICENSED"
 }
