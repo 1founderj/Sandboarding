@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Sandboarding en las dunas de La Joya | Waiky Adventours Arequipa",
+    "description": "Full day de sandboarding en las dunas de La Joya, Arequipa. Salida desde tu hotel o nuestra oficina, guía, movilidad y tablas incluidas. Atardecer en el desierto y regreso a las 7 p.m.",
+    "ogImage": "/assets/img/og-sandboarding.jpg"
+  },
+  "hero": {
+    "eyebrow": "Arequipa · Perú",
+    "h1": "Sandboarding en las dunas de La Joya",
+    "subtitle": "Un full day en el desierto: descensos en dunas de más de 70 metros, la luz dorada del atardecer y el regreso a Arequipa con la arena todavía en los zapatos.",
+    "badge": "Full day · Salida 2:00 p.m.",
+    "ctaPrimary": "Reservar por WhatsApp",
+    "ctaSecondary": "Ver el recorrido",
+    "media": "hero-desierto"
+  },
+  "intro": {
+    "eyebrow": "Waiky Adventours",
+    "title": "Aventura con raíz andina, guiada desde Arequipa.",
+    "text": "Somos una agencia de viajes y turismo arequipeña. Conocemos el desierto, su luz y sus horarios: por eso te llevamos a las dunas de La Joya a la hora exacta en que la arena empieza a ponerse dorada.",
+    "text2": "Salimos desde tu hotel o desde nuestra oficina en Santa Marta 101. Nosotros ponemos la movilidad turística, el guía y las tablas; tú solo traes las ganas de deslizarte.",
+    "imageMain": "atardecer-tabla",
+    "imageSecondary": "amigas-atardecer",
+    "cta": "Conoce la experiencia"
+  },
+  "summary": {
+    "items": [
+      {
+        "icon": "clock",
+        "label": "Duración",
+        "value": "Full day · 2:00 a 7:00 p.m."
+      },
+      {
+        "icon": "dune",
+        "label": "Dunas",
+        "value": "Descensos de más de 70 m"
+      },
+      {
+        "icon": "pin",
+        "label": "Punto de salida",
+        "value": "Tu hotel u oficina Santa Marta 101"
+      },
+      {
+        "icon": "sun",
+        "label": "Atardecer",
+        "value": "Parte del recorrido"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "time": "2:00 p.m.",
+      "title": "Recojo y salida",
+      "description": "Te recogemos en tu hotel o nos encontramos en nuestra oficina, en Calle Santa Marta 101, Cercado.",
+      "type": "transfer"
+    },
+    {
+      "time": "1 h 30 min",
+      "title": "Camino a La Joya",
+      "description": "Viaje aproximado de una hora y media hacia las dunas de La Joya.",
+      "type": "transfer"
+    },
+    {
+      "time": "Tarde",
+      "title": "Dunas y descensos",
+      "description": "Buscamos las dunas más altas de La Joya para deslizarnos en tabla, con descensos de más de 70 metros.",
+      "type": "practice"
+    },
+    {
+      "time": "Atardecer",
+      "title": "La luz del desierto",
+      "description": "El ocaso llega para disfrutar del atardecer costero y quedarnos con las mejores vistas de las dunas.",
+      "type": "break"
+    },
+    {
+      "time": "7:00 p.m.",
+      "title": "Regreso a Arequipa",
+      "description": "Retorno aproximado a la ciudad. Fin de nuestros servicios.",
+      "type": "return"
+    }
+  ],
+  "location": {
+    "title": "Dónde ocurre",
+    "text": "El tour se realiza en las dunas de La Joya, al suroeste de Arequipa. El traslado desde la ciudad toma aproximadamente una hora y media.",
+    "meetingPoint": "Tu hotel o nuestra oficina en Calle Santa Marta 101, Cercado, Arequipa.",
+    "mapEmbedOrLink": "https://www.google.com/maps?q=Dunas%20de%20La%20Joya%2C%20Arequipa%2C%20Per%C3%BA&z=11&output=embed",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Dunas+de+La+Joya%2C+Arequipa%2C+Per%C3%BA",
+    "notes": ""
+  },
+  "pricing": {
+    "currency": "PEN",
+    "options": [],
+    "notes": "Consúltanos por WhatsApp la tarifa vigente para tu fecha y número de personas. Te confirmamos disponibilidad y precio antes de cualquier pago.",
+    "media": "ocaso-tabla"
+  },
+  "included": {
+    "included": [
+      "Movilidad turística ida y vuelta",
+      "Guía durante el tour",
+      "Tablas de sandboarding"
+    ],
+    "notIncluded": [
+      "Alimentación",
+      "Agua y snacks",
+      "Gastos extra"
+    ],
+    "extras": []
+  },
+  "safety": {
+    "intro": "La actividad se realiza en dunas abiertas y con el acompañamiento de nuestro guía. Sigue sus indicaciones y disfruta con calma.",
+    "blocks": [
+      {
+        "title": "Equipo",
+        "text": "Te entregamos la tabla de sandboarding. Lleva ropa cómoda, calzado cerrado y protección para el sol."
+      },
+      {
+        "title": "Indicaciones del guía",
+        "text": "Antes de cada descenso, el guía te explicará la posición y el recorrido. Mantén distancia con otros participantes."
+      },
+      {
+        "title": "Hidratación",
+        "text": "El agua y los snacks no están incluidos. Lleva lo necesario para la tarde en el desierto."
+      }
+    ],
+    "requirements": [
+      {
+        "title": "Edad mínima",
+        "text": "Consultar por WhatsApp antes de reservar si viajas con menores de edad."
+      },
+      {
+        "title": "Estado físico",
+        "text": "La actividad implica caminar sobre arena; avísanos si tienes alguna condición que requiera atención especial."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "mediaId": "chica-mirador",
+      "caption": "La Joya desde lo alto"
+    },
+    {
+      "mediaId": "descenso-duna",
+      "caption": "El descenso"
+    },
+    {
+      "mediaId": "sandboarder-sentado",
+      "caption": "Pausa en la arena"
+    },
+    {
+      "mediaId": "retrato-tabla",
+      "caption": "Listo para bajar"
+    },
+    {
+      "mediaId": "ocaso-tabla",
+      "caption": "Ocaso en el desierto"
+    },
+    {
+      "mediaId": "dos-tablas",
+      "caption": "Equipo listo"
+    },
+    {
+      "mediaId": "orilla-duna",
+      "caption": "Entre dunas"
+    },
+    {
+      "mediaId": "dunas-tarde",
+      "caption": "El grupo en La Joya"
+    }
+  ],
+  "team": [],
+  "reviews": [],
+  "faq": [
+    {
+      "question": "¿A qué hora es la salida y el regreso?",
+      "answer": "La salida es a las 2:00 p.m. y el regreso aproximado a Arequipa es a las 7:00 p.m. Te recogemos en tu hotel o nos encontramos en Santa Marta 101."
+    },
+    {
+      "question": "¿Dónde se practica el sandboarding?",
+      "answer": "En las dunas de La Joya, a aproximadamente una hora y media de Arequipa. El traslado está incluido."
+    },
+    {
+      "question": "¿Qué incluye el tour?",
+      "answer": "Movilidad turística, guía y tabla de sandboarding. No incluye alimentación, agua, snacks ni gastos extra."
+    },
+    {
+      "question": "¿Puedo participar si es mi primera vez?",
+      "answer": "El guía te acompaña durante la actividad y te da las indicaciones para descender. Si tienes dudas, escríbenos antes de reservar."
+    },
+    {
+      "question": "¿Cuánto cuesta?",
+      "answer": "Consúltanos por WhatsApp la tarifa vigente para tu fecha y número de personas. Te confirmamos disponibilidad y precio antes de cualquier pago."
+    },
+    {
+      "question": "¿Qué debo llevar?",
+      "answer": "Ropa cómoda, calzado cerrado, protector solar, agua y snacks. El agua y los snacks no están incluidos en el tour."
+    },
+    {
+      "question": "¿Cómo reservo?",
+      "answer": "Escríbenos por WhatsApp con la fecha tentativa y el número de personas. Te confirmamos disponibilidad y los siguientes pasos antes de cualquier pago."
+    }
+  ],
+  "policies": {
+    "cancellation": "",
+    "weather": "",
+    "payment": "",
+    "minimumGroup": ""
+  },
+  "finalCta": {
+    "title": "Tu atardecer en el desierto empieza aquí.",
+    "text": "Cuéntanos cuándo vienes y nosotros nos encargamos del resto.",
+    "button": "Reservar por WhatsApp",
+    "media": "ocaso-4x4"
+  },
+  "whatsappTemplate": "Hola, quiero información sobre {experiencia}. [Fecha: {fecha}.] [Personas: {personas}.] [Idioma: {idioma}.]"
+}

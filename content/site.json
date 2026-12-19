@@ -1,0 +1,55 @@
+{
+  "brand": {
+    "legalName": "",
+    "tradeName": "Waiky Adventours",
+    "ruc": "",
+    "logo": "logo.webp",
+    "logoDark": "logo-white.webp"
+  },
+  "contact": {
+    "phone": "+51 54 215514",
+    "whatsappNumber": "51959538164",
+    "email": "waikyadventours@hotmail.com",
+    "address": "Calle Santa Marta 101, Cercado, Arequipa, Perú",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Calle+Santa+Marta+101%2C+Cercado%2C+Arequipa%2C+Per%C3%BA",
+    "social": {
+      "instagram": "https://www.instagram.com/waiky_adventoursaqp/",
+      "facebook": "",
+      "tiktok": "",
+      "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g294313-d12280177-Reviews-Waikyadventours-Arequipa_Arequipa_Region.html",
+      "googleBusiness": ""
+    },
+    "phones": [
+      "+51 54 215514",
+      "+51 959 538 164",
+      "+51 974 748 986"
+    ]
+  },
+  "legalLinks": {
+    "complaintsBookUrl": "",
+    "privacyUrl": "",
+    "termsUrl": "",
+    "cookiesUrl": ""
+  },
+  "compliance": {
+    "registryNote": "",
+    "esnnaNotice": ""
+  },
+  "analytics": {
+    "ga4Id": "",
+    "gtmId": "",
+    "metaPixelId": ""
+  },
+  "form": {
+    "endpoint": "",
+    "captchaSiteKey": ""
+  },
+  "domain": "https://www.waikyadventours.com",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "credits": {
+    "photography": "Alexei López"
+  }
+}

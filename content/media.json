@@ -1,0 +1,390 @@
+{
+  "items": [
+    {
+      "id": "hero-desierto",
+      "type": "image",
+      "src": "/assets/img/hero-desierto-1600.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/hero-desierto-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/assets/img/hero-desierto-960.webp",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "src": "/assets/img/hero-desierto-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/assets/img/hero-desierto-1600.webp",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/assets/img/hero-desierto-2000.webp",
+          "width": 2000,
+          "height": 1500
+        },
+        {
+          "src": "/assets/img/hero-desierto-2400.webp",
+          "width": 2400,
+          "height": 1800
+        }
+      ],
+      "width": 4000,
+      "height": 3000,
+      "alt": {
+        "es": "Un viajero levanta su tabla de sandboarding frente a las dunas y el valle de La Joya, Arequipa",
+        "en": "A traveler holds a sandboard overhead in front of the La Joya dunes and valley, Arequipa"
+      }
+    },
+    {
+      "id": "atardecer-tabla",
+      "type": "image",
+      "src": "/assets/img/atardecer-tabla-960.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/atardecer-tabla-480.webp",
+          "width": 480,
+          "height": 721
+        },
+        {
+          "src": "/assets/img/atardecer-tabla-720.webp",
+          "width": 720,
+          "height": 1082
+        },
+        {
+          "src": "/assets/img/atardecer-tabla-960.webp",
+          "width": 960,
+          "height": 1442
+        },
+        {
+          "src": "/assets/img/atardecer-tabla-1200.webp",
+          "width": 1200,
+          "height": 1803
+        }
+      ],
+      "width": 1363,
+      "height": 2048,
+      "alt": {
+        "es": "Sandboarder sobre su tabla en una duna de La Joya con el sol dorado detrás",
+        "en": "Sandboarder on a board on a La Joya dune with the golden sun behind"
+      }
+    },
+    {
+      "id": "amigas-atardecer",
+      "type": "image",
+      "src": "/assets/img/amigas-atardecer-1280.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/amigas-atardecer-640.webp",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "src": "/assets/img/amigas-atardecer-960.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "src": "/assets/img/amigas-atardecer-1280.webp",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "src": "/assets/img/amigas-atardecer-1600.webp",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "src": "/assets/img/amigas-atardecer-2000.webp",
+          "width": 2000,
+          "height": 1125
+        }
+      ],
+      "width": 4786,
+      "height": 2692,
+      "alt": {
+        "es": "Tres amigas con una tabla de sandboarding disfrutan del atardecer en las dunas",
+        "en": "Three friends with a sandboard enjoy the sunset on the dunes"
+      }
+    },
+    {
+      "id": "chica-mirador",
+      "type": "image",
+      "src": "/assets/img/chica-mirador-1200.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/chica-mirador-480.webp",
+          "width": 480,
+          "height": 319
+        },
+        {
+          "src": "/assets/img/chica-mirador-800.webp",
+          "width": 800,
+          "height": 532
+        },
+        {
+          "src": "/assets/img/chica-mirador-1200.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/assets/img/chica-mirador-1600.webp",
+          "width": 1600,
+          "height": 1065
+        }
+      ],
+      "width": 2048,
+      "height": 1363,
+      "alt": {
+        "es": "Una viajera observa el valle de La Joya desde la cresta de una duna",
+        "en": "A traveler looks out over the La Joya valley from a dune ridge"
+      }
+    },
+    {
+      "id": "sandboarder-sentado",
+      "type": "image",
+      "src": "/assets/img/sandboarder-sentado-1200.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/sandboarder-sentado-480.webp",
+          "width": 480,
+          "height": 319
+        },
+        {
+          "src": "/assets/img/sandboarder-sentado-800.webp",
+          "width": 800,
+          "height": 532
+        },
+        {
+          "src": "/assets/img/sandboarder-sentado-1200.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/assets/img/sandboarder-sentado-1600.webp",
+          "width": 1600,
+          "height": 1065
+        }
+      ],
+      "width": 2048,
+      "height": 1363,
+      "alt": {
+        "es": "Un participante descansa sentado sobre su tabla en medio de las dunas",
+        "en": "A participant rests on a sandboard amid the dunes"
+      }
+    },
+    {
+      "id": "descenso-duna",
+      "type": "image",
+      "src": "/assets/img/descenso-duna-960.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/descenso-duna-480.webp",
+          "width": 480,
+          "height": 721
+        },
+        {
+          "src": "/assets/img/descenso-duna-720.webp",
+          "width": 720,
+          "height": 1082
+        },
+        {
+          "src": "/assets/img/descenso-duna-960.webp",
+          "width": 960,
+          "height": 1442
+        },
+        {
+          "src": "/assets/img/descenso-duna-1200.webp",
+          "width": 1200,
+          "height": 1803
+        }
+      ],
+      "width": 1363,
+      "height": 2048,
+      "alt": {
+        "es": "Viajero desciende una duna de arena en tabla de sandboarding",
+        "en": "Traveler rides down a sand dune on a sandboard"
+      }
+    },
+    {
+      "id": "retrato-tabla",
+      "type": "image",
+      "src": "/assets/img/retrato-tabla-960.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/retrato-tabla-480.webp",
+          "width": 480,
+          "height": 721
+        },
+        {
+          "src": "/assets/img/retrato-tabla-720.webp",
+          "width": 720,
+          "height": 1082
+        },
+        {
+          "src": "/assets/img/retrato-tabla-960.webp",
+          "width": 960,
+          "height": 1442
+        },
+        {
+          "src": "/assets/img/retrato-tabla-1200.webp",
+          "width": 1200,
+          "height": 1803
+        }
+      ],
+      "width": 1363,
+      "height": 2048,
+      "alt": {
+        "es": "Un viajero posa sonriente de pie sobre su tabla en las dunas",
+        "en": "A traveler smiles while standing on a sandboard in the dunes"
+      }
+    },
+    {
+      "id": "dos-tablas",
+      "type": "image",
+      "src": "/assets/img/dos-tablas-720.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/dos-tablas-480.webp",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "src": "/assets/img/dos-tablas-720.webp",
+          "width": 720,
+          "height": 540
+        },
+        {
+          "src": "/assets/img/dos-tablas-960.webp",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "es": "Viajero sostiene dos tablas de sandboarding en las dunas de La Joya",
+        "en": "Traveler holds two sandboards in the La Joya dunes"
+      }
+    },
+    {
+      "id": "orilla-duna",
+      "type": "image",
+      "src": "/assets/img/orilla-duna-1200.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/orilla-duna-480.webp",
+          "width": 480,
+          "height": 319
+        },
+        {
+          "src": "/assets/img/orilla-duna-800.webp",
+          "width": 800,
+          "height": 532
+        },
+        {
+          "src": "/assets/img/orilla-duna-1200.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/assets/img/orilla-duna-1600.webp",
+          "width": 1600,
+          "height": 1065
+        }
+      ],
+      "width": 2048,
+      "height": 1363,
+      "alt": {
+        "es": "Dos viajeras sobre la arena en las dunas de La Joya",
+        "en": "Two travelers on the sand in the La Joya dunes"
+      }
+    },
+    {
+      "id": "ocaso-tabla",
+      "type": "image",
+      "src": "/assets/img/ocaso-tabla-640.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/ocaso-tabla-480.webp",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "src": "/assets/img/ocaso-tabla-640.webp",
+          "width": 640,
+          "height": 960
+        }
+      ],
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Silueta de un sandboarder levantando su tabla frente al sol poniente",
+        "en": "Silhouette of a sandboarder raising a board against the setting sun"
+      }
+    },
+    {
+      "id": "dunas-tarde",
+      "type": "image",
+      "src": "/assets/img/dunas-tarde-720.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/dunas-tarde-480.webp",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "src": "/assets/img/dunas-tarde-720.webp",
+          "width": 720,
+          "height": 540
+        },
+        {
+          "src": "/assets/img/dunas-tarde-960.webp",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "es": "Grupo de viajeros con tablas de sandboarding en las dunas de La Joya",
+        "en": "Group of travelers with sandboards in the La Joya dunes"
+      }
+    },
+    {
+      "id": "ocaso-4x4",
+      "type": "image",
+      "src": "/assets/img/ocaso-4x4-720.webp",
+      "srcset": [
+        {
+          "src": "/assets/img/ocaso-4x4-480.webp",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "src": "/assets/img/ocaso-4x4-720.webp",
+          "width": 720,
+          "height": 540
+        },
+        {
+          "src": "/assets/img/ocaso-4x4-960.webp",
+          "width": 960,
+          "height": 720
+        }
+      ],
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "es": "Silueta de un 4x4 y viajeros al atardecer en el desierto",
+        "en": "Silhouette of a 4x4 and travelers at sunset in the desert"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "title": "Sandboarding in the La Joya Dunes | Waiky Adventours Arequipa",
+    "description": "A full-day sandboarding trip to the La Joya dunes from Arequipa. Hotel or office pickup, guide, transport and sandboards included. Desert sunset and return around 7 p.m.",
+    "ogImage": "/assets/img/og-sandboarding.jpg"
+  },
+  "hero": {
+    "eyebrow": "Arequipa · Peru",
+    "h1": "Sandboarding in the La Joya dunes",
+    "subtitle": "A full day in the desert: rides down dunes over 70 meters high, the golden light of sunset and the ride back to Arequipa with sand still in your shoes.",
+    "badge": "Full day · Departure 2:00 p.m.",
+    "ctaPrimary": "Book on WhatsApp",
+    "ctaSecondary": "See the itinerary",
+    "media": "hero-desierto"
+  },
+  "intro": {
+    "eyebrow": "Waiky Adventours",
+    "title": "Andean-rooted adventure, guided from Arequipa.",
+    "text": "We are an Arequipa travel and tourism agency. We know the desert, its light and its timing, so we take you to the La Joya dunes at the exact hour when the sand turns gold.",
+    "text2": "We pick you up at your hotel or meet at our office on Santa Marta 101. We provide the tourist transport, the guide and the boards; you only bring your excitement.",
+    "imageMain": "atardecer-tabla",
+    "imageSecondary": "amigas-atardecer",
+    "cta": "Discover the experience"
+  },
+  "summary": {
+    "items": [
+      {
+        "icon": "clock",
+        "label": "Duration",
+        "value": "Full day · 2:00–7:00 p.m."
+      },
+      {
+        "icon": "dune",
+        "label": "Dunes",
+        "value": "Rides down dunes over 70 m"
+      },
+      {
+        "icon": "pin",
+        "label": "Meeting point",
+        "value": "Your hotel or our office, Santa Marta 101"
+      },
+      {
+        "icon": "sun",
+        "label": "Sunset",
+        "value": "Part of the route"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "time": "2:00 p.m.",
+      "title": "Pickup and departure",
+      "description": "We pick you up at your hotel or meet at our office at Calle Santa Marta 101, Cercado.",
+      "type": "transfer"
+    },
+    {
+      "time": "1 h 30 min",
+      "title": "On the road to La Joya",
+      "description": "The drive to the La Joya dunes takes about an hour and a half.",
+      "type": "transfer"
+    },
+    {
+      "time": "Afternoon",
+      "title": "Dunes and descents",
+      "description": "We find the highest dunes in La Joya and ride down on sandboards from heights of over 70 meters.",
+      "type": "practice"
+    },
+    {
+      "time": "Sunset",
+      "title": "Desert light",
+      "description": "The sun goes down and the coastal desert glows, with wide views over the dunes.",
+      "type": "break"
+    },
+    {
+      "time": "7:00 p.m.",
+      "title": "Back to Arequipa",
+      "description": "Estimated return to the city. End of our services.",
+      "type": "return"
+    }
+  ],
+  "location": {
+    "title": "Where it happens",
+    "text": "The tour takes place in the La Joya dunes, southwest of Arequipa. The drive from the city takes about an hour and a half.",
+    "meetingPoint": "Your hotel or our office at Calle Santa Marta 101, Cercado, Arequipa.",
+    "mapEmbedOrLink": "https://www.google.com/maps?q=Dunas%20de%20La%20Joya%2C%20Arequipa%2C%20Per%C3%BA&z=11&output=embed",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Dunas+de+La+Joya%2C+Arequipa%2C+Per%C3%BA",
+    "notes": ""
+  },
+  "pricing": {
+    "currency": "PEN",
+    "options": [],
+    "notes": "Message us on WhatsApp for the current rate for your date and group size. We will confirm availability and price before any payment.",
+    "media": "ocaso-tabla"
+  },
+  "included": {
+    "included": [
+      "Round-trip tourist transport",
+      "Guide",
+      "Sandboarding boards"
+    ],
+    "notIncluded": [
+      "Meals",
+      "Water and snacks",
+      "Extra expenses"
+    ],
+    "extras": []
+  },
+  "safety": {
+    "intro": "The trip takes place on open dunes with a guide accompanying the group. Follow the guide's instructions and enjoy at your own pace.",
+    "blocks": [
+      {
+        "title": "Equipment",
+        "text": "We provide the sandboard. Wear comfortable clothes, closed shoes and sun protection."
+      },
+      {
+        "title": "Guide's instructions",
+        "text": "Before each descent, the guide will explain the position and the route. Keep a safe distance from other participants."
+      },
+      {
+        "title": "Hydration",
+        "text": "Water and snacks are not included. Bring what you need for the afternoon in the desert."
+      }
+    ],
+    "requirements": [
+      {
+        "title": "Minimum age",
+        "text": "Message us on WhatsApp before booking if you are travelling with minors."
+      },
+      {
+        "title": "Physical condition",
+        "text": "The activity involves walking on sand; let us know if you have any condition that requires special attention."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "mediaId": "chica-mirador",
+      "caption": "La Joya from above"
+    },
+    {
+      "mediaId": "descenso-duna",
+      "caption": "The ride down"
+    },
+    {
+      "mediaId": "sandboarder-sentado",
+      "caption": "A pause in the sand"
+    },
+    {
+      "mediaId": "retrato-tabla",
+      "caption": "Ready to ride"
+    },
+    {
+      "mediaId": "ocaso-tabla",
+      "caption": "Desert sunset"
+    },
+    {
+      "mediaId": "dos-tablas",
+      "caption": "Gear ready"
+    },
+    {
+      "mediaId": "orilla-duna",
+      "caption": "Among the dunes"
+    },
+    {
+      "mediaId": "dunas-tarde",
+      "caption": "The group in La Joya"
+    }
+  ],
+  "team": [],
+  "reviews": [],
+  "faq": [
+    {
+      "question": "What time is departure and return?",
+      "answer": "Departure is at 2:00 p.m. and the estimated return to Arequipa is 7:00 p.m. We pick you up at your hotel or meet at Santa Marta 101."
+    },
+    {
+      "question": "Where is the sandboarding done?",
+      "answer": "In the La Joya dunes, about an hour and a half from Arequipa. Transport is included."
+    },
+    {
+      "question": "What does the tour include?",
+      "answer": "Tourist transport, guide and sandboard. It does not include meals, water, snacks or extra expenses."
+    },
+    {
+      "question": "Is it suitable if it's my first time?",
+      "answer": "The guide accompanies you and explains how to ride down. If you have questions, message us before booking."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Message us on WhatsApp for the current rate for your date and group size. We will confirm availability and price before any payment."
+    },
+    {
+      "question": "What should I bring?",
+      "answer": "Comfortable clothes, closed shoes, sun protection, water and snacks. Water and snacks are not included in the tour."
+    },
+    {
+      "question": "How do I book?",
+      "answer": "Message us on WhatsApp with your tentative date and number of people. We'll confirm availability and next steps before any payment."
+    }
+  ],
+  "policies": {
+    "cancellation": "",
+    "weather": "",
+    "payment": "",
+    "minimumGroup": ""
+  },
+  "finalCta": {
+    "title": "Your desert sunset starts here.",
+    "text": "Tell us when you're coming and we'll take care of the rest.",
+    "button": "Book on WhatsApp",
+    "media": "ocaso-4x4"
+  },
+  "whatsappTemplate": "Hello, I'd like information about {experiencia}. [Date: {fecha}.] [People: {personas}.] [Language: {idioma}.]"
+}
